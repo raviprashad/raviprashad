@@ -47,8 +47,8 @@ An OT cybersecurity appliance that protects industrial systems without ever lett
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=raviprashad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=raviprashad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=raviprashad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=raviprashad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 
 <img src="https://streak-stats.demolab.com/?user=raviprashad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
